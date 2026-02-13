@@ -1,0 +1,9 @@
+College ID       capacity    name
+
+2000              2     Massachusetts Institute of Technology
+
+1500              3     Harvard University
+
+3000              4     University of Virginia
+
+0450              3     Brown

@@ -1,0 +1,16 @@
+Massachusetts Institute of Technology (capacity 2) accepted student list: 
+126     Mary Beth Brown      1600
+097     John  Wayne      1599
+567     Frank  Williams      1599
+Harvard University (capacity 3) accepted student list: 
+065     Robin  Hood      1580
+587     Sr  Lancelot      1350
+999     Einstein Clone AI Generated Fictional Jr      400
+University of Virginia (capacity 4) accepted student list: 
+Brown (capacity 3) accepted student list: 
+542     Frank  Sinatra      1570
+222     Michael  Jackson      1568
+477     Jennifer  Lopez      1565
+
+Students NOT ACCEPTED ANYWHERE:
+123     No where  Brad S      100

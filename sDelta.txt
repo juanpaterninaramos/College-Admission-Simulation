@@ -1,0 +1,11 @@
+Student Name         SID     SSN         SAT score   List of Colleges
+Mary  ;  Beth; Brown;  126  xx-xx-xxxx    1600       Massachusetts Institute of Technology; Harvard University ;Brown  ;#
+John ;; Wayne;         097   xx-xx-xxxx 1599     Massachusetts Institute of Technology; Harvard University; Brown; #
+Frank Jr.;; Williams;      567   xx-xx-xxxx   1599  Massachusetts Institute of Technology; Brown; Harvard University; #
+Frank;; Sinatra;  542  xx-xx-xxxx 1570 Massachusetts Institute of Technology;  Brown  ; Harvard University;#
+Michael;;Jackson ; 222   xx-xx-xxxx   1568   Brown ; Massachusetts Institute of Technology; Harvard University;#
+Jennifer;;  Lopez ;     477 xx-xx-xxxx   1565    Massachusetts Institute of Technology; Brown ; Harvard University;   #
+Robin  ;; Hood;   065 xx-xx-xxxx 1580 Harvard University ; Brown ; Massachusetts Institute of Technology;#
+Sr. ;; Lancelot ;  587 xx-xx-xxxx 1350  Massachusetts Institute of Technology  ; Brown ; Harvard University;#
+Einstein Clone  ; AI Generated; Fictional Jr.  ; 999  xx-xx-xxxx 400 Harvard University;#
+No where ;  ; Brad S; 123 xx-xx-xxxx  100 Brown;#
